@@ -37,7 +37,7 @@ O app está em teste e ainda não tem arquivo pra baixar. Pra usar, você precis
 
 **O backup parou com o app fechado.** Veja se **Subir com o app fechado** está ligado em Ajustes. Ao abrir o app, ele continua de onde parou.
 
-**O app vê o resto do meu Drive?** Não. Ele só acessa o que ele mesmo criou. Veja a [política de privacidade](docs/PRIVACIDADE.md).
+**O app vê o resto do meu Drive?** Não. Ele só acessa o que ele mesmo criou. Veja o [rascunho da política de privacidade](docs/PRIVACIDADE.md).
 
 **Achei um problema.** [Conte aqui](https://github.com/bruno-l-rossi/limpa-memoria/issues/new).
 
